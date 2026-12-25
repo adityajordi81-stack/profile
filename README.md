@@ -1,22 +1,60 @@
-# Halo, Saya Moh Andre Praditya 👋
+<div align="center">
 
-![Profile Views](https://komarev.com/ghpvc/?username=adityajordi81-stack&color=blue&style=flat)
+# Moh Andre Praditya
 
-Saya developer web yang lagi fokus belajar dan membangun aplikasi pakai Laravel.
-Saat ini lagi mengembangkan aplikasi pondok pesantren untuk admin dan wali santri.
+### Full-Stack Developer | Laravel Enthusiast
 
-- 🔭 Lagi mengerjakan: Aplikasi Manajemen Pondok Pesantren
-- 🌱 Lagi belajar: Laravel & PWA
-- 💻 Tertarik dengan: Web Development
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=38BDF8&center=true&vCenter=true&width=435&lines=Building+useful+web+applications;Laravel+%2B+MySQL+Developer;Always+learning+new+technologies)](https://git.io/typing-svg)
+
+![Profile Views](https://komarev.com/ghpvc/?username=adityajordi81-stack&label=PROFILE+VIEWS&color=38bdf8&style=for-the-badge)
+
+</div>
+
+## 👨‍💻 Tentang Saya
+
+Saya seorang developer web yang berfokus pada pengembangan aplikasi menggunakan Laravel.
+Saat ini saya sedang membangun sistem manajemen pondok pesantren untuk membantu
+admin dan wali santri mengelola aktivitas, data, dan informasi dengan lebih efisien.
+
+- 🔭 **Sedang mengerjakan:** Sistem Manajemen Pondok Pesantren
+- 🌱 **Sedang dipelajari:** Laravel, PWA, dan REST API
+- 💡 **Minat:** Full-Stack Web Development
+- 🤝 **Terbuka untuk:** Kolaborasi project open source dan pengembangan aplikasi
 
 ## 🛠️ Tech Stack
 
-![Skills](https://skillicons.dev/icons?i=php,laravel,mysql,html,css,js,tailwind,git,github,vscode)
+<div align="center">
 
-## 📊 GitHub Stats
+![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
+![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwind-css&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 
-![Stats](https://github-readme-stats.vercel.app/api?username=adityajordi81-stack&show_icons=true&theme=tokyonight)
+</div>
 
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=adityajordi81-stack&layout=compact&theme=tokyonight)
+## 🚀 Proyek Unggulan
 
-![Streak](https://github-readme-streak-stats.herokuapp.com/?user=adityajordi81-stack&theme=tokyonight)
+### 🏫 Sistem Manajemen Pondok Pesantren
+
+Aplikasi web untuk mendukung administrasi pondok pesantren dan memberikan kemudahan
+akses informasi bagi wali santri.
+
+- **Role:** Admin dan wali santri
+- **Fitur:** Manajemen data santri, keuangan, kegiatan, dan PWA
+- **Teknologi:** Laravel, MySQL, Tailwind CSS
+
+## 📊 GitHub Activity
+
+<div align="center">
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=adityajordi81-stack&show_icons=true&theme=tokyonight&hide_border=true)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=adityajordi81-stack&layout=compact&theme=tokyonight&hide_border=true)
+
+![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=adityajordi81-stack&theme=tokyonight&hide_border=true)
+
+</div>
