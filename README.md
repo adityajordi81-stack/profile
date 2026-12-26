@@ -27,3 +27,9 @@ Moh Andre Praditya
 <div align="center">
 <img src="https://skillicons.dev/icons?i=php,laravel,python,mysql,tailwind,js,html,css,git,github,vscode" alt="Tech Stack" />
 </div>
+
+<div align="center">
+
+<img src="{{IE_0}}https://skillicons.dev/icons?i=php,laravel,mysql,html,css,js,tailwind,git,github,vscode&theme=dark{{/IE_0}}" alt="Skills" />
+
+</div>
