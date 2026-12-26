@@ -1,22 +1,27 @@
-# Halo, Saya Moh Andre Praditya 👋
+>_ cat about_me.json
+{
+  "name": "Moh Andre Praditya",
+  "username": "adityajordi81-stack",
+  "role": "Web Developer",
+  "current_project": "Aplikasi Manajemen Pondok Pesantren (Admin & Wali Santri)",
+  "currently_learning": ["Laravel", "Progressive Web Apps (PWA)"],
+  "interests": ["Web Development", "Backend Architecture", "Clean UI"],
+  "location": "Indonesia"
+}
 
-![Profile Views](https://komarev.com/ghpvc/?username=adityajordi81-stack&color=blue&style=flat)
 
-Saya developer web yang lagi fokus belajar dan membangun aplikasi pakai Laravel.
-Saat ini lagi mengembangkan aplikasi pondok pesantren untuk admin dan wali santri.
+>_ ./current_mission.sh
 
-- 🔭 Lagi mengerjakan: Aplikasi Manajemen Pondok Pesantren
-- 🌱 Lagi belajar: Laravel & PWA
-- 💻 Tertarik dengan: Web Development
+🔭 Lagi mengerjakan: Aplikasi Manajemen Pondok Pesantren untuk memudahkan admin dan wali santri
 
-## 🛠️ Tech Stack
+🌱 Lagi belajar: Mendalami Laravel & PWA (Progressive Web Apps)
 
-![Skills](https://skillicons.dev/icons?i=php,laravel,mysql,html,css,js,tailwind,git,github,vscode)
+💻 Tertarik dengan: Web Development modern dan sistem informasi terintegrasi
 
-## 📊 GitHub Stats
+⚡ Motto: "Code, build, and solve real-world problems."
 
-![Stats](https://github-readme-stats.vercel.app/api?username=adityajordi81-stack&show_icons=true&theme=tokyonight)
+>_ ls ./tech_stack
 
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=adityajordi81-stack&layout=compact&theme=tokyonight)
+>_ ./show_github_stats.sh
 
-![Streak](https://github-readme-streak-stats.herokuapp.com/?user=adityajordi81-stack&theme=tokyonight)
+>_ ./activity_graph.sh
