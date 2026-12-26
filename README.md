@@ -5,8 +5,8 @@
   <br/>
   <img src="https://capsule-render.vercel.app/api?type=waving&height=170&text=SYSTEM.ONLINE&fontSize=42&fontAlignY=40&color=0:020617,100:063d16&fontColor=00ff41&desc=accessing+profile+interface...&descAlignY=65&descSize=15&animation=twinkling" alt="Cyber header" />
   <br/>
-  [![Profile Views](https://komarev.com/ghpvc/?username=adityajordi81-stack&style=for-the-badge&color=brightgreen&label=PROFILE+ACCESS)](https://github.com/adityajordi81-stack)
-  [![GitHub followers](https://img.shields.io/github/followers/adityajordi81-stack?style=for-the-badge&color=00ff41&labelColor=020617&logo=github)](https://github.com/adityajordi81-stack)
+  [![Profile Views](https://komarev.com/ghpvc/?username=adityajordi81-stack&style=for-the-badge&color=brightgreen&label=)](https://github.com/adityajordi81-stack)
+ followers](https://img.shields.io/github/followers/adityajordi81-stack?style=for-the-badge&color=00ff41&labelColor=020617&logo=github)](https://github.com/adityajordi81-stack)
 </div>
 
 bash
