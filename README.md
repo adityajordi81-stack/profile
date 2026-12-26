@@ -26,7 +26,6 @@ Moh Andre Praditya
 [+] Learning   : PWA & Modern Web Architecture
 [+] Status     : Building apps for Pondok Pesantren
 [!] Mission    : Convert ideas into useful digital systems
-## Tech Stack
 <div align="center">
   <img src="https://skillicons.dev/icons?i=php,laravel,python,js,html,css" />
 </div>
