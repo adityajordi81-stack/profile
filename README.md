@@ -33,3 +33,12 @@ Moh Andre Praditya
 <img src="{{IE_0}}https://skillicons.dev/icons?i=php,laravel,mysql,html,css,js,tailwind,git,github,vscode&theme=dark{{/IE_0}}" alt="Skills" />
 
 </div>
+
+> system_metrics<div align="center">
+
+<img height="180" src="{{IE_1}}https://github-readme-stats.vercel.app/api?username=adityajordi81-stack&show_icons=true&hide_border=true&bg_color=020617&title_color=00ff41&icon_color=00ff41&text_color=9fe6a0&ring_color=00ff41{{/IE_1}}" alt="GitHub stats" />
+<img height="180" src="{{IE_2}}https://github-readme-stats.vercel.app/api/top-langs/?username=adityajordi81-stack&layout=compact&hide_border=true&bg_color=020617&title_color=00ff41&text_color=9fe6a0{{/IE_2}}" alt="Top languages" />
+
+<img src="{{IE_3}}https://github-readme-streak-stats.herokuapp.com/?user=adityajordi81-stack&hide_border=true&background=020617&ring=00ff41&fire=00ff41&currStreakLabel=00ff41&sideLabels=9fe6a0&dates=9fe6a0&currStreakNum=ffffff&sideNums=ffffff{{/IE_3}}" alt="GitHub streak" />
+
+</div>
