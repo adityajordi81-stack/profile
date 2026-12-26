@@ -24,6 +24,16 @@ Moh Andre Praditya
 [!] Mission    : Convert ideas into useful digital systems
 </pre>
 
+![Profile Views](https://komarev.com/ghpvc/?username=adityajordi81-stack&color=blue&style=flat)
+
+Saya developer web yang lagi fokus belajar dan membangun aplikasi pakai Laravel.
+Saat ini lagi mengembangkan aplikasi pondok pesantren untuk admin dan wali santri.
+
+- 🔭 Lagi mengerjakan: Aplikasi Manajemen Pondok Pesantren
+- 🌱 Lagi belajar: Laravel & PWA
+- 💻 Tertarik dengan: Web Development
+
+
 <div align="center">
 <img src="https://skillicons.dev/icons?i=php,laravel,python,mysql,tailwind,js,html,css,git,github,vscode" alt="Tech Stack" />
 </div>
@@ -42,3 +52,15 @@ Moh Andre Praditya
 <img src="{{IE_3}}https://github-readme-streak-stats.herokuapp.com/?user=adityajordi81-stack&hide_border=true&background=020617&ring=00ff41&fire=00ff41&currStreakLabel=00ff41&sideLabels=9fe6a0&dates=9fe6a0&currStreakNum=ffffff&sideNums=ffffff{{/IE_3}}" alt="GitHub streak" />
 
 </div>
+
+## 🛠️ Tech Stack
+
+![Skills](https://skillicons.dev/icons?i=php,laravel,mysql,html,css,js,tailwind,git,github,vscode)
+
+## 📊 GitHub Stats
+
+![Stats](https://github-readme-stats.vercel.app/api?username=adityajordi81-stack&show_icons=true&theme=tokyonight)
+
+![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=adityajordi81-stack&layout=compact&theme=tokyonight)
+
+![Streak](https://github-readme-streak-stats.herokuapp.com/?user=adityajordi81-stack&theme=tokyonight)
